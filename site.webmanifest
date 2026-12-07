@@ -1,0 +1,1 @@
+{ "name": "CRYNNEX", "short_name": "CRYNNEX", "icons": [{ "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" }], "background_color": "#07070C", "theme_color": "#07070C", "display": "standalone" }
